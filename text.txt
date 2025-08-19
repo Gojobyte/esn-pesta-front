@@ -1,0 +1,10 @@
+# revenir a la relise precedante
+./rollback.sh IP_SERVEUR --prev 1
+
+# revenir a une relise precise
+./rollback.sh IP_SERVEUR esn-pesta-front_20250817_192201
+
+# deployer le fichier 
+deploy.sh
+
+
